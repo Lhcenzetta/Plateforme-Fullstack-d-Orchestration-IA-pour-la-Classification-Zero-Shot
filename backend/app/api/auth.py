@@ -32,8 +32,6 @@ def decode_token(token: str):
         return jwt.decode(token, SECRET_KEY, algorithms=[ALGORITHM])
     except JWTError:
         return None
-
-
 def verify_token(cred: HTTPAuthorizationCredentials = Depends(bearer_scheme)):
     token = cred.credentials
     decoded = decode_token(token)
