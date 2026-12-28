@@ -29,9 +29,7 @@ export default function(){
             <h2 className="text-center text-gray-600 mb-6">
             Please signup
             </h2>
-
                 <form onSubmit={submitform} className="space-y-4">
-
                 <div className="flex flex-col">
                     <label className="font-medium text-gray-700">Username :</label>
                     <input
